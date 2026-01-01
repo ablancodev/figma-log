@@ -1,0 +1,14 @@
+# Archivo de configuración con credenciales
+.env
+
+# Directorio de exportaciones
+exports/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
